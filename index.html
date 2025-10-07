@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nice — Prototype fidèle</title>
+  <meta name="description" content="Prototype visuel inspiré — layout moderne, responsive et animations douces.">
+
+  <!-- Icons & favicon (SVG inline fallback in /assets if besoin) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (usage légal) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/">PrettySoftBaby</a>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#features">Fonctionnalités</a></li>
+          <li><a href="#work">Exemples</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title">Design clair, effets subtils</h1>
+          <p class="hero-sub">Prototype responsive reproduisant l’aspect d’un site moderne — animations, cartes, galerie, formulaire.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#work">Voir les exemples</a>
+            <a class="btn outline" href="#contact">Nous contacter</a>
+          </div>
+
+          <ul class="stats">
+            <li><strong>120+</strong><span>Projets</span></li>
+            <li><strong>24h</strong><span>Déploiement</span></li>
+            <li><strong>Responsive</strong><span>Mobiles & Desktop</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="card-3d">
+            <img src="5.jpeg" alt="Visuel principal">
+            <div class="card-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section features">
+      <div class="container">
+        <h2 class="section-title">Fonctionnalités</h2>
+        <div class="grid features-grid">
+          <article class="feature">
+            <div class="feature-icon">⚡</div>
+            <h3>Performances</h3>
+            <p>Chargement optimisé, lazy loading et animations légères.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🎨</div>
+            <h3>Style</h3>
+            <p>Palette douce, typographies contrastées et espacement réfléchi.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">📱</div>
+            <h3>Mobile-first</h3>
+            <p>Navigation tactile, menu hamburger et grille responsive.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Gallery -->
+    <section id="work" class="section gallery">
+      <div class="container">
+        <h2 class="section-title">Exemples & Galerie</h2>
+        <div class="masonry">
+          <!-- Cards variées pour imitation du site original -->
+          <article class="piece">
+            <img loading="lazy" src="1.jpeg" alt="Projet 1" data-full="1.jpeg=Projet+1">
+            <div class="piece-info">
+              <h4>Projet 1</h4>
+              <p>Prototype d’interface — priorité sur lisibilité et hiérarchie.</p>
+            </div>
+          </article>
+
+          <article class="piece tall">
+            <img loading="lazy" src="2.jpeg" alt="Projet 2" data-full="2.jpeg=Projet+2">
+            <div class="piece-info">
+              <h4>Projet 2</h4>
+              <p>Mise en page immersive.</p>
+            </div>
+          </article>
+
+          <article class="piece">
+            <img loading="lazy" src="3.jpeg" alt="Projet 3" data-full="3.jpeg">
+            <div class="piece-info">
+              <h4>Projet 3</h4>
+              <p>Design modulaire et composants réutilisables.</p>
+            </div>
+          </article>
+
+          <article class="piece">
+            <img loading="lazy" src="4.jpeg" alt="Projet 4" data-full="4.jpeg">
+            <div class="piece-info">
+              <h4>Projet 4</h4>
+              <p>Transitions fluides et micro-interactions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+            <div class="row">
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" required>
+            </div>
+            <div class="row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+            </div>
+            <div class="row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+            <div class="row">
+              <button class="btn primary" type="submit">Envoyer</button>
+            </div>
+          </form>
+
+          <aside class="contact-aside">
+            <h3>Adresse & réseaux</h3>
+            <p>Avant-projet, maquette et déploiement rapide.</p>
+            <ul class="contact-meta">
+              <li>Email: hello@example.com</li>
+              <li>Téléphone: +229 00 00 00 00</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> PrettySoftBaby — Prototype</div>
+      <div class="socials">
+        <a href="#" aria-label="Twitter">T</a>
+        <a href="#" aria-label="GitHub">GH</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-close" aria-label="Fermer">×</button>
+    <img id="lb-img" src="" alt="Agrandissement">
+  </div>
+
+<script>
+// Attendre un court instant (500 ms) pour laisser la page s'afficher
+setTimeout(() => {
+  window.location.replace('home.html');
+}, 500);
+</script>
+
+
+  <script src="main.js"></script>
+</body>
+</html>
